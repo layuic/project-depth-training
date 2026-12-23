@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目思考深度训练"
+  short_description: "拆解项目设计取舍、失败场景与证据边界，通过逐题追问训练面试表达"
+  default_prompt: "请用 $project-depth-training 拆解我提供的项目，整理关键设计决策、替代方案、失败场景和证据边界，再从最值得深挖的一项开始训练。"
